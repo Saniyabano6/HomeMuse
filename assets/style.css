@@ -1,0 +1,19 @@
+:root{--ivory:#FDF7E1;--beige:#EFE4C4;--terra:#BF9952;--choco:#42431A;--olive:#42431A}
+*{box-sizing:border-box;margin:0}body{background:var(--ivory);color:#42431A;font:300 16px/1.7 Jost,sans-serif}
+h1,h2,h3{font-family:Fraunces,serif;font-weight:300;color:var(--choco);line-height:1.2}h1{font-size:clamp(2rem,5vw,4rem)}h2{margin-bottom:20px}a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center;padding:16px 5vw;border-bottom:1px solid var(--beige)}.logo{font:500 1.7rem Fraunces,serif;margin-right:auto}
+details{position:relative}summary{cursor:pointer}details div{position:absolute;z-index:5;background:var(--ivory);border:1px solid var(--beige);padding:12px;width:220px;max-height:60vh;overflow:auto}details a{display:block}
+section{padding:48px 5vw}.banner{padding:110px 5vw;background:var(--olive) center/cover}.banner *{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px}
+img{width:100%;object-fit:cover;background:var(--beige)}article img,.grid>img,#main{aspect-ratio:4/5}article img{transition:opacity .3s}article img:hover{opacity:.85}
+.thumb{width:80px;height:90px;cursor:pointer}.tiles,.line{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+button,input,select,.btn{font:inherit;color:inherit;background:transparent;border:1px solid var(--choco);padding:8px 14px;display:inline-block;cursor:pointer}.solid{background:var(--terra);border-color:var(--terra);color:#fff}button:disabled{opacity:.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}footer{background:var(--choco);color:var(--beige);padding:40px 5vw}
+@media(max-width:700px){.two{grid-template-columns:1fr}details div{position:static}}
+.ic{width:22px;height:22px;vertical-align:middle}
+/* logo theme */
+nav{border-bottom:2px solid var(--terra)}
+.solid{color:#1F230C}
+button:hover:not(:disabled),.btn:hover{background:var(--choco);border-color:var(--choco);color:var(--ivory)}
+footer{background:var(--choco);color:var(--ivory);border-top:4px solid var(--terra)}
+.banner{box-shadow:inset 0 0 0 100vmax #42431A55}
